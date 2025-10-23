@@ -1,0 +1,11 @@
+[project]
+name = "RenderingFlow"
+version = "0.1.0"
+description = "This workflow help translators to do translation and QA work."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+]
